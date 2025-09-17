@@ -1,0 +1,22 @@
+[
+    { "id": 1, "date": "2025-01-02", "category": "Food", "amount": 250.50, "note": "Lunch with friends" },
+    { "id": 2, "date": "2025-01-05", "category": "Travel", "amount": 1200.00, "note": "Cab ride to airport" },
+    { "id": 3, "date": "2025-01-08", "category": "Shopping", "amount": 899.99, "note": "New headphones" },
+    { "id": 4, "date": "2025-01-10", "category": "Food", "amount": 150.00, "note": "Snacks and coffee" },
+    { "id": 5, "date": "2025-01-12", "category": "Bills", "amount": 2300.00, "note": "Electricity bill" },
+    { "id": 6, "date": "2025-01-15", "category": "Entertainment", "amount": 450.00, "note": "Movie tickets" },
+    { "id": 7, "date": "2025-01-17", "category": "Travel", "amount": 850.00, "note": "Train ticket" },
+    { "id": 8, "date": "2025-01-18", "category": "Health", "amount": 700.00, "note": "Doctor appointment" },
+    { "id": 9, "date": "2025-01-20", "category": "Food", "amount": 320.75, "note": "Dinner at restaurant" },
+    { "id": 10, "date": "2025-01-22", "category": "Shopping", "amount": 1999.00, "note": "Shoes" },
+    { "id": 11, "date": "2025-01-23", "category": "Bills", "amount": 999.00, "note": "Internet recharge" },
+    { "id": 12, "date": "2025-01-25", "category": "Food", "amount": 120.00, "note": "Breakfast" },
+    { "id": 13, "date": "2025-01-26", "category": "Travel", "amount": 400.00, "note": "Auto rickshaw" },
+    { "id": 14, "date": "2025-01-27", "category": "Shopping", "amount": 1500.00, "note": "Backpack" },
+    { "id": 15, "date": "2025-01-28", "category": "Entertainment", "amount": 299.00, "note": "Music subscription" },
+    { "id": 16, "date": "2025-01-29", "category": "Food", "amount": 280.00, "note": "Street food" },
+    { "id": 17, "date": "2025-01-30", "category": "Health", "amount": 1350.00, "note": "Pharmacy" },
+    { "id": 18, "date": "2025-02-01", "category": "Travel", "amount": 500.00, "note": "Bus pass" },
+    { "id": 19, "date": "2025-02-02", "category": "Bills", "amount": 2200.00, "note": "Rent" },
+    { "id": 20, "date": "2025-02-03", "category": "Shopping", "amount": 600.00, "note": "Stationery" }
+]
